@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Nexus Keeper (F5)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/NexusKeeper.ConsoleApp/bin/Debug/net8.0/NexusKeeper.dll",
+      "cwd": "${workspaceFolder}/NexusKeeper.ConsoleApp",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}

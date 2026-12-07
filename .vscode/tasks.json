@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "${workspaceFolder}/NexusKeeper.ConsoleApp/NexusKeeper.ConsoleApp.csproj"],
+      "problemMatcher": "$msCompile",
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "Запустить Nexus Keeper",
+      "type": "shell",
+      "command": "dotnet run --project NexusKeeper.ConsoleApp",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "Тесты",
+      "type": "shell",
+      "command": "dotnet test",
+      "problemMatcher": "$msCompile",
+      "group": "test"
+    }
+  ]
+}
